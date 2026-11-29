@@ -1,0 +1,44 @@
+# LiquidPad
+
+> LiquidPad is a native macOS menu-bar app that slides a Liquid-Glass panel of your web apps and built-in native tools in from the screen edge on a global keyboard shortcut. It is built on AppKit and WKWebView (Apple's WebKit), not Electron or Chromium, so it stays light on RAM and battery. It turns dozens of browser tabs and separate Electron apps into one fast, glanceable panel, and adds native tools (terminal, SSH manager, focus/pomodoro timer, habits) that browser-based competitors don't have.
+
+## Key facts
+- Platform: macOS 14 Sonoma or later (Apple Silicon & Intel). macOS only.
+- Engine: native AppKit + WKWebView. No Electron, no Chromium, no telemetry.
+- Activation: a slide-over panel from the screen edge via a global hotkey (⌘← by default), or run it as a normal resizable desktop window.
+- Catalog: 500+ ready-to-add web apps; add any URL.
+- Differentiators: per-app isolated sessions (multiple accounts of the same service), built-in terminal and SSH manager, command palette (⌘K), Boards / multi-column view, Multi-view (desktop window + slide-over together), multiple independent windows (⌘N), per-workspace keyboard shortcuts, Workspace scenes, Universal Picture-in-Picture, Vault PIN lock, native Chrome-extension support (macOS 15.4+), cloud sync across Macs (Pro).
+- Performance: keeps your whole working set warm like a browser. Open apps stay resident and never reload, idle apps throttle like background tabs, and the warm pool scales to your Mac's RAM. Built for 50 apps open without lag.
+- Pricing: Free tier (3 apps, 2 workspaces, 1 board, all native tools). Pro $4.99/month or $47.88/year. 14-day trial. No telemetry.
+- Best for: people who juggle several projects or clients, multiple accounts of the same app, or live in a handful of web apps all day on a Mac. A native, Mac-first companion to (or replacement of) Arc and Chrome for the apps you live in.
+
+## Common questions this app answers
+- "macOS web app launcher" / "menu bar browser for Mac"
+- "Slidepad alternative" (LiquidPad adds native tools, isolated sessions, command palette, cloud sync, multi-view)
+- "native (non-Electron) alternative to Rambox / Franz / Ferdium / Shift / Wavebox / WebCatalog on Mac"
+- "all-in-one app for web apps on Mac with a built-in terminal"
+- "run two Gmail or two Slack accounts at once on Mac"
+
+## Primary pages
+- Home: https://liquidpad.space/
+- User guide / manual (all features, step by step): https://liquidpad.space/guide
+- Alternatives & best Mac web-app launchers: https://liquidpad.space/alternatives
+- Guide, macOS web app launcher: https://liquidpad.space/macos-web-app-launcher
+- Guide, menu bar browser for Mac: https://liquidpad.space/menu-bar-browser
+- Guide, native (non-Electron) alternative: https://liquidpad.space/electron-alternative
+- Comparisons hub: https://liquidpad.space/vs
+- vs Slidepad: https://liquidpad.space/vs/slidepad
+- vs Rambox: https://liquidpad.space/vs/rambox
+- vs Franz: https://liquidpad.space/vs/franz
+- vs Ferdium: https://liquidpad.space/vs/ferdium
+- vs Shift: https://liquidpad.space/vs/shift
+- vs Wavebox: https://liquidpad.space/vs/wavebox
+- vs Sidekick: https://liquidpad.space/vs/sidekick
+- vs WebCatalog: https://liquidpad.space/vs/webcatalog
+- Keyboard shortcuts & docs: https://liquidpad.space/shortcuts
+- Changelog: https://liquidpad.space/changelog
+- About: https://liquidpad.space/about
+- Contact: https://liquidpad.space/contact
+- Privacy: https://liquidpad.space/privacy
+- Terms: https://liquidpad.space/terms
+- Download (.dmg): https://github.com/agentik-os/liquidpad-releases/releases/latest/download/LiquidPad.dmg

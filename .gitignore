@@ -1,0 +1,33 @@
+.build/
+LiquidPad.app/
+.swiftpm/
+*.xcodeproj
+.DS_Store
+/tmp/
+
+# website (Next.js) build artifacts
+website/node_modules
+website/.next
+website/.vercel
+website/next-env.d.ts
+
+LiquidPad.zip
+LiquidPad.app/
+LiquidPad.dmg
+.vercel
+
+# generated release artifact (uploaded to GitHub Releases)
+appcast.xml
+
+# scratch probe binaries
+/check_panel
+/test_*
+/verify_runtime_material
+
+# chromium experiment (Electron) — build artifacts
+experiments/chromium/liquidpad-chromium/node_modules/
+experiments/chromium/liquidpad-chromium/dist/
+
+# secrets-vault: commit ciphertext, never plaintext
+!vault/
+!vault/**
