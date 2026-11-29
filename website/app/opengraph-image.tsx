@@ -1,5 +1,7 @@
 import { ImageResponse } from "next/og";
 
+export const dynamic = "force-static";
+
 export const runtime = "edge";
 export const alt = "LiquidPad: your web apps and native tools, one swipe from the edge";
 export const size = { width: 1200, height: 630 };

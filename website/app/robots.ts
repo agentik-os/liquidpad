@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 
+export const dynamic = "force-static";
+
 // We WANT AI answer-engine + search crawlers in (this is a consumer Mac app — broad
 // ingestion seeds future citations in ChatGPT / Perplexity / Google AI Overviews / Siri).
 // Listed explicitly so the intent is unambiguous and future-proof.
